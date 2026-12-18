@@ -1,6 +1,6 @@
 ### I'm Thun 
 
-I study Chemical Engineering at Aalto University, with a minor in Quantum Technology. For my bachelor's thesis I built atomic models of reconstructed semiconductor surfaces from published coordinates, so that they can be used directly as input structures for DFT and machine-learning calculations.
+I study Chemical Engineering at Aalto University, with a minor in Quantum Technology. For my bachelor's thesis I built atomic models of reconstructed semiconductor surfaces from published coordinates.
 
 #### What I work on
 
